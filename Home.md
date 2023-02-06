@@ -1,4 +1,4 @@
-# [boot.S](https://github.com/maxilli13/raspvisor_M1/blob/master/src/boot.S)
+# [boot.S](https://github.com/maxilli13/raspvisor_M1/wiki/boot.S)
 Le code de démarrage est mis dans la section .text.boot qui permettra ensuite de le mettre à l'adresse 0 dans le linker.
 La fonction d'entrée est \_start.
 
@@ -7,7 +7,7 @@ La fonction d'entrée est \_start.
 * [el2\_entry](https://github.com/maxilli13/raspvisor_M1/wiki/boot.S#el2\_entry)
     * [create\_pgd\_entry](https://github.com/maxilli13/raspvisor_M1/wiki/boot.S#create\_pgd\_entry)
 
-# [mini\_uart.c](https://github.com/maxilli13/raspvisor_M1/blob/master/src/mini_uart.c)
+# [mini\_uart.c](https://github.com/maxilli13/raspvisor_M1/wiki/mini_uart.c)
 Ce code nous permet de recevoir ou d'envoyer des données sur le port série.
 Le raspberry pi 3 possède deux ports séries.
 
@@ -17,7 +17,7 @@ Le raspberry pi 3 possède deux ports séries.
 * [is\_uart\_forwarded\_task](https://github.com/maxilli13/raspvisor_M1/wiki/mini_uart.c#is\_uart\_forwarded\_task)
 * [handle\_uart\_irq](https://github.com/maxilli13/raspvisor_M1/wiki/mini_uart.c#handle\_uart\_irq)
 
-# [sched.c](https://github.com/maxilli13/raspvisor_M1/blob/master/src/sched.c)
+# [sched.c](https://github.com/maxilli13/raspvisor_M1/wiki/sched.c)
 On récupère la tâche initiale définit dans sched.h.
 Puis, on définit une liste qui contiendra nos tâches ainsi qu'un entier qui contient le nombre de tâches courantes.
 
@@ -32,7 +32,7 @@ Puis, on définit une liste qui contiendra nos tâches ainsi qu'un entier qui co
 * [vm\_leaving\_work](https://github.com/maxilli13/raspvisor_M1/wiki/sched.c#vm\_leaving\_work)
 * [show\_task\_list](https://github.com/maxilli13/raspvisor_M1/wiki/sched.c#show\_task\_list)
 
-# [sched.S](https://github.com/maxilli13/raspvisor_M1/blob/master/src/sched.S)
+# [sched.S](https://github.com/maxilli13/raspvisor_M1/wiki/sched.S)
 Ce fichier contient une seule fonction : cpu\_switch\_to.
 
 * [cpu\_switch\_to](https://github.com/maxilli13/raspvisor_M1/wiki/sched.S#cpu\_switch\_to)
