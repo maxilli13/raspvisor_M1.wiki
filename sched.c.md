@@ -1,4 +1,6 @@
-Cette page décrit le code de [sched.c](https://github.com/maxilli13/raspvisor_M1/blob/master/src/sched.c)
+Cette page décrit le code de [sched.c](https://github.com/maxilli13/raspvisor_M1/blob/master/src/sched.c) et [sched.S](https://github.com/maxilli13/raspvisor_M1/blob/master/src/sched.S).
+
+# sched.c
 
 ## [\_schedule](https://github.com/maxilli13/raspvisor_M1/blob/master/src/sched.c#L16-L41)
 Cette fonction permet de choisir la prochaine tâche à exécuter.
@@ -36,3 +38,9 @@ Puis, elle va appeler schedule.
 ## [show\_task\_list](https://github.com/maxilli13/raspvisor_M1/blob/master/src/sched.c#L121-L128)
 Cette fonction permet d'afficher la liste des tâches avec leur pid, nom, état.
 Il affiche aussi certaines caractéristiques telles que : 
+
+# sched.S
+
+## [cpu\_switch\_to](https://github.com/maxilli13/raspvisor_M1/blob/master/src/sched.S#L4-L24)
+Cette fonction permet de switcher de la tâche courante vers une nouvelle tâche.
+Elle a pour objectif de sauvegarder le contexte de la tâche courante et de charger le contexte de la nouvelle tâche.
