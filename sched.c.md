@@ -1,3 +1,5 @@
+Cette page décrit le code de [sched.c](https://github.com/maxilli13/raspvisor_M1/blob/master/src/sched.c)
+
 ## [\_schedule](https://github.com/maxilli13/raspvisor_M1/blob/master/src/sched.c#L16-L41)
 Cette fonction permet de choisir la prochaine tâche à exécuter.
 Elle a le comportement suivant :
