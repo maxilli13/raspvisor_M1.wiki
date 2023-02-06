@@ -2,7 +2,10 @@
 Le code de démarrage est mis dans la section .text.boot qui permettra ensuite de le mettre à l'adresse 0 dans le linker.
 La fonction d'entrée est \_start.
 
-* [\_start](##\_start)
+* [\_start](#\_start)
+* [master](#master)
+* [el2\_entry](#el2\_entry)
+    * [create\_pgd\_entry](#create\_pgd\_entry)
 
 ## [\_start](https://github.com/maxilli13/raspvisor_M1/blob/eec39f5cd91165286d48031a6df5e85c6db9be76/src/boot.S#L8-L13)
 MSR permet de récuperer les registres de configuration du processeur.
@@ -51,6 +54,12 @@ Puis, une page de table est créée à l'adresse pg\_dir
 Ce code nous permet de recevoir ou d'envoyer des données sur le port série.
 Le raspberry pi 3 possède deux ports séries.
 
+* [\_uart\_send](#\_uart\_send)
+* [uart\_send](#uart\_send)
+* [uart\_recv](#uart\_recv)
+* [is\_uart\_forwarded\_task](#is\_uart\_forwarded\_task)
+* [handle\_uart\_irq](#handle\_uart\_irq)
+
 ## [\_uart\_send](https://github.com/maxilli13/raspvisor_M1/blob/master/src/mini_uart.c#L9-L15)
 Cette fonction permet d'envoyer un caractère sur le port série.
 
@@ -78,6 +87,17 @@ Elle a le comportement suivant :
 # [sched.c](https://github.com/maxilli13/raspvisor_M1/blob/master/src/sched.c)
 On récupère la tâche initiale définit dans sched.h.
 Puis, on définit une liste qui contiendra nos tâches ainsi qu'un entier qui contient le nombre de tâches courantes.
+
+* [\_schedule](#\_schedule)
+* [schedule](#schedule)
+* [set\_cpu\_virtual\_interrupt](#set\_cpu\_virtual\_interrupt)
+* [switch\_to](#switch\_to)
+* [timer\_tick](#timer\_tick)
+* [exit\_task](#exit\_task)
+* [set\_cpu\_sysregs](#set\_cpu\_sysregs)
+* [vm\_entering\_work](#vm\_entering\_work)
+* [vm\_leaving\_work](#vm\_leaving\_work)
+* [show\_task\_list](#show\_task\_list)
 
 ## [\_schedule](https://github.com/maxilli13/raspvisor_M1/blob/master/src/sched.c#L16-L41)
 Cette fonction permet de choisir la prochaine tâche à exécuter.
@@ -118,6 +138,8 @@ Il affiche aussi certaines caractéristiques telles que :
 
 # [sched.S](https://github.com/maxilli13/raspvisor_M1/blob/master/src/sched.S)
 Ce fichier contient une seule fonction : cpu\_switch\_to.
+
+* [cpu\_switch\_to](#cpu\_switch\_to)
 
 ## [cpu\_switch\_to](https://github.com/maxilli13/raspvisor_M1/blob/master/src/sched.S#L4-L24)
 Cette fonction permet de switcher de la tâche courante vers une nouvelle tâche.
