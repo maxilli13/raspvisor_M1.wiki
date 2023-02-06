@@ -5,11 +5,13 @@
 
 ## Documentation de Raspvisor
 
-- [[Structure générale]]
+<!-- - [[Structure générale]] -->
 - [[Par fichier]]
-- [[Mappage mémoire]]
+<!-- - [[Mappage mémoire]] -->
 
+<!-- 
 ## Opérations sur Raspvisor
 
 - [[Debugging]]
 - [[Testing]]
+-->
