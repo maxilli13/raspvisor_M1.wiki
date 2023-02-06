@@ -1,7 +1,4 @@
-
-* [irq.S](#irq.S)
-* [irq.c](#irq.c)
-
+Cette page décrit le code de [irq.S](https://github.com/maxilli13/raspvisor_M1/blob/master/src/irq.S) et [irq.c](https://github.com/maxilli13/raspvisor_M1/blob/master/src/irq.c).
 ## irq.S
 
 Ce fichier assenbleur contient trois fonctions
