@@ -1,3 +1,5 @@
+Cette page décrit le code de [mini_uart.c](https://github.com/maxilli13/raspvisor_M1/blob/master/src/mini_uart.c).
+
 ## [\_uart\_send](https://github.com/maxilli13/raspvisor_M1/blob/master/src/mini_uart.c#L9-L15)
 Cette fonction permet d'envoyer un caractère sur le port série.
 
