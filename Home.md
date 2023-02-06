@@ -7,13 +7,16 @@ La fonction d'entrée est \_start.
 * [el2\_entry](#el2\_entry)
     * [create\_pgd\_entry](#create\_pgd\_entry)
 
+<details>
+<summary>More details</summary>
+
 ## [\_start](https://github.com/maxilli13/raspvisor_M1/blob/eec39f5cd91165286d48031a6df5e85c6db9be76/src/boot.S#L8-L13)
+
 MSR permet de récuperer les registres de configuration du processeur.
 Les 8 bits de poids faibles du registre mpidr\_el1 sont récupérés. (définit dans sched.h et initialisé grâce get\_all\_sysreges dans utils.S).
 Ils représentent le Affinity Level 0 (Aff0) (comment est-il définit pour chaque cœur ?) du cœur, qui est un identifiant unique donné à chaque cœur.
 Le cœur avec Aff0 = 0 est branché sur master.
 Les autres ne seront pas utilisés et sont branchés sur proc\_hang qui est une boucle infinie pour les faire arrêter de travailler.
-
 
 ## [master](https://github.com/maxilli13/raspvisor_M1/blob/eec39f5cd91165286d48031a6df5e85c6db9be76/src/boot.S#L18-36)
 Cette partie initialise certains registres EL2 et EL3.
@@ -49,6 +52,7 @@ Récupère le registre pg\_dir (différence multiple de 4 KB) et le stocke dans 
 Récupère la taille PG\_DIR\_SIZE et le stockons dans x1.
 Ensuite, la fonction memzero est appelé avec x0 et x1 en argument.
 Puis, une page de table est créée à l'adresse pg\_dir
+</details>
 
 # [mini\_uart.c](https://github.com/maxilli13/raspvisor_M1/blob/master/src/mini_uart.c)
 Ce code nous permet de recevoir ou d'envoyer des données sur le port série.
@@ -59,6 +63,9 @@ Le raspberry pi 3 possède deux ports séries.
 * [uart\_recv](#uart\_recv)
 * [is\_uart\_forwarded\_task](#is\_uart\_forwarded\_task)
 * [handle\_uart\_irq](#handle\_uart\_irq)
+
+<details>
+<summary>More details</summary>
 
 ## [\_uart\_send](https://github.com/maxilli13/raspvisor_M1/blob/master/src/mini_uart.c#L9-L15)
 Cette fonction permet d'envoyer un caractère sur le port série.
@@ -83,6 +90,7 @@ Elle a le comportement suivant :
     * un chiffre est tapé, cela change la tâche courante vers celle dont le pid correspond au chiffre
     * le caractère 'l' est tapé, cela affiche la liste des tâches
     * la ESCAPE\_CHAR est tapé, cela envoie la ESCAPE\_CHAR vers la tâche courante (permet d'éviter l'impossibilité d'envoyer la ESCAPE\_CHAR à une tâche).
+</details>
 
 # [sched.c](https://github.com/maxilli13/raspvisor_M1/blob/master/src/sched.c)
 On récupère la tâche initiale définit dans sched.h.
@@ -98,6 +106,9 @@ Puis, on définit une liste qui contiendra nos tâches ainsi qu'un entier qui co
 * [vm\_entering\_work](#vm\_entering\_work)
 * [vm\_leaving\_work](#vm\_leaving\_work)
 * [show\_task\_list](#show\_task\_list)
+
+<details>
+<summary>More details</summary>
 
 ## [\_schedule](https://github.com/maxilli13/raspvisor_M1/blob/master/src/sched.c#L16-L41)
 Cette fonction permet de choisir la prochaine tâche à exécuter.
@@ -135,13 +146,17 @@ Puis, elle va appeler schedule.
 ## [show\_task\_list](https://github.com/maxilli13/raspvisor_M1/blob/master/src/sched.c#L121-L128)
 Cette fonction permet d'afficher la liste des tâches avec leur pid, nom, état.
 Il affiche aussi certaines caractéristiques telles que : 
+</details>
 
 # [sched.S](https://github.com/maxilli13/raspvisor_M1/blob/master/src/sched.S)
 Ce fichier contient une seule fonction : cpu\_switch\_to.
 
 * [cpu\_switch\_to](#cpu\_switch\_to)
 
+<details>
+<summary>More details</summary>
+
 ## [cpu\_switch\_to](https://github.com/maxilli13/raspvisor_M1/blob/master/src/sched.S#L4-L24)
 Cette fonction permet de switcher de la tâche courante vers une nouvelle tâche.
 Elle a pour objectif de sauvegarder le contexte de la tâche courante et de charger le contexte de la nouvelle tâche.
-
+</details>
