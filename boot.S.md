@@ -1,3 +1,5 @@
+Cette page décrit le code de [boot.S](https://github.com/maxilli13/raspvisor_M1/blob/master/src/boot.S).
+
 ## [\_start](https://github.com/maxilli13/raspvisor_M1/blob/eec39f5cd91165286d48031a6df5e85c6db9be76/src/boot.S#L8-L13)
 
 MSR permet de récuperer les registres de configuration du processeur.
