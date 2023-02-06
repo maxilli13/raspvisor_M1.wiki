@@ -1,25 +1,15 @@
-## Table of Contents
+## Général
 
-- [[Home]]
-- [[Getting Started]]
+- [[Présentation]]
 
-## Architecture
-
-- [[Authentication Flow]]
-- [[Administration]]
-
-## Infrastructure
-
-- [[Cron Jobs]]
-- [[Deployment Procedure]]
-- [[Environment Variables]]
-
-## Operations
-
-- [[Debugging]]
-- [[Testing]]
 
 ## Documentation de Raspvisor
 
 - [[Structure générale]]
 - [[Par fichier]]
+- [[Mappage mémoire]]
+
+## Opérations sur Raspvisor
+
+- [[Debugging]]
+- [[Testing]]
