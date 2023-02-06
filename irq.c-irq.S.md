@@ -2,7 +2,7 @@
 * [irq.S](#irq.S)
 * [irq.c](#irq.c)
 
-# irq.S
+## irq.S
 
 Ce fichier assenbleur contient trois fonctions
 La fonction "irq_vector_init" permet d’initialiser la table des vecteurs d'interruptions en
@@ -21,7 +21,7 @@ cette opération désactive les interruptions pour le processeur.
 Toutes ces fonctions se terminent par au retour dans le code qui les appellent avec
 l'instruction ret
 
-# irq.c
+## irq.c
 
 La fonction "enable_interrupt_controller()" permet d’activer les contrôleurs
 d'interruptions avec la fonction "put32()" pour ecrire les registres ENABLE_IRQS_1 pour
