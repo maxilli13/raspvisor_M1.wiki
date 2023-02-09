@@ -37,8 +37,8 @@ Ce fichier contient une seule fonction : cpu\_switch\_to.
 
 * [cpu\_switch\_to](https://github.com/maxilli13/raspvisor_M1/wiki/sched.S#cpu\_switch\_to)
 
-# [irq.c](https://github.com/maxilli13/raspvisor_M1/wiki/irq.c)
+# [irq.c](https://github.com/maxilli13/raspvisor_M1/wiki/irq.c-irq.S)
 
-# [irq.S](https://github.com/maxilli13/raspvisor_M1/wiki/irq.S)
+# [irq.S](https://github.com/maxilli13/raspvisor_M1/wiki/irq.c-irq.S)
 
 # [entry.S](https://github.com/maxilli13/raspvisor_M1/wiki/entry.S)
