@@ -11,7 +11,7 @@ Pour ce faire, la fonction fait plusieurs étapes :
 — Ensuite, nous copions la fréquence de notre compteur du registre cntfrq_el0 à notre registre local f et la valeur actuels de notre compteur du registre cntpct_el0 au registre t.
 — Elle ajoute en suite à la valeur dans le registre t une valeur d’attente
 — Enfin, nous utilisons notre registre local r pour prendre en boucle la valeur actuel de notre compteur du registre cntpct_el0, tant qu’elle est
-inférieur à la valeur du registre t pour lequel avait été rajouté une valeur d’attente.
+inférieur à la valeur du registre t pour lequel avait été rajouté une valeur d’attente.  
 [Lien documentation CNTFRQ_EL0 and CNTPCT_EL0](https://forums.raspberrypi.com/viewtopic.php?t=309297)
 
 ## [get_system_timer](https://github.com/maxilli13/raspvisor_M1/blob/master/src/delays.c#L58-L70)
