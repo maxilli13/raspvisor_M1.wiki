@@ -42,3 +42,10 @@ Ce fichier contient une seule fonction : cpu\_switch\_to.
 # [irq.S](https://github.com/maxilli13/raspvisor_M1/wiki/irq.c-irq.S#irqs)
 
 # [entry.S](https://github.com/maxilli13/raspvisor_M1/wiki/entry.S)
+
+# [timer.c](https://github.com/maxilli13/raspvisor_M1/wiki/timer.c)
+* [timer_init](https://github.com/maxilli13/raspvisor_M1/wiki/timer.c#timer_init)
+* [handle_timer1_irq](https://github.com/maxilli13/raspvisor_M1/wiki/timer.c#handle_timer1_irq)
+* [handle_timer3_irq](https://github.com/maxilli13/raspvisor_M1/wiki/timer.c#handle_timer3_irq)
+* [get_physical_timer_count](https://github.com/maxilli13/raspvisor_M1/wiki/timer.c#get_physical_timer_count)
+* [show_systimer_info](https://github.com/maxilli13/raspvisor_M1/wiki/timer.c#show_systimer_info)
