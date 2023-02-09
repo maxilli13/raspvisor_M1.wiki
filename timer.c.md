@@ -1,4 +1,5 @@
 Cette page décrit le code de [timer.c](https://github.com/maxilli13/raspvisor_M1/blob/master/src/timer.c).
+https://github.com/s-matyukevich/raspberry-pi-os/blob/master/docs/lesson03/rpi-os.md
 
 ## [timer_init(void)](https://github.com/maxilli13/raspvisor_M1/blob/master/src/timer.c#L9-L11)
 Cette fonction va initialiser notre timer. GET32 va charger la valeur contenue dans l’adresse x0 vers pour le mettre registre w0. PUT32 va stocker la valeur w1 à l’adresse que stocke x0.
@@ -19,7 +20,10 @@ Cette fonction va accuser l’interruption 3 en écrivant 3 au registre TIMER_cs
 ## [get_physical_timer_count()](https://github.com/maxilli13/raspvisor_M1/blob/master/src/timer.c#L25-L29)
 Cette fonction va retourner un compteur de temporisation physique de 64bits.
 — Elle va d’abord récupérer les valeurs de temporisation (valeur permettant d’attendre un laps de temps entre deux évènements) des registres TIMER_CLO et TIMER_CHI.
-— Elle va ensuite combiner la valeur de TIMER_CLO avec la valeur de TIMER_CHI décalé de 32 bits avec l’opérateur OR. Mais comme TIMER_CHI est décalé de 32 bits, sa valeur vaut toujours 0, donc en fait, on ne retourne que la valeur dans TIMER_CLO qui est notre compteur de temps.
+— Elle va ensuite combiner la valeur de TIMER_CLO avec la valeur de TIMER_CHI décalé de 32 bits avec l’opérateur OR. Mais comme TIMER_CHI est décalé de 32 bits, sa valeur vaut toujours 0, donc en fait, on ne retourne que la valeur dans TIMER_CLO qui est notre compteur de temps.  
+![adl1](https://user-images.githubusercontent.com/70491931/217747323-4c1cf613-9cbb-4f0f-a4b6-eece4623336f.png)  
+![adl2](https://user-images.githubusercontent.com/70491931/217747355-a4213711-bb84-487a-8ff5-27f807c4e260.png)  
+![adl3](https://user-images.githubusercontent.com/70491931/217747369-6c47af95-53e2-4649-aa66-c28a50f99ca4.png)  
 
 ## [show_systimer_info()](https://github.com/maxilli13/raspvisor_M1/blob/master/src/timer.c#L31-L35)
 Cette fonction va nous permettre de récupérer les informations des timers systèmes dans des variables initialisés dans le fichier bcm2837.c. Puis, ces variables sont actualisés en récupérant les valeurs dans les registres mémoires des différents compteurs.
