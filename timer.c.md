@@ -1,4 +1,4 @@
-Cette page décrit le code de [timer.c](https://github.com/maxilli13/raspvisor_M1/blob/master/src/timer.c).
+Cette page décrit le code de [timer.c](https://github.com/maxilli13/raspvisor_M1/blob/master/src/timer.c).  
 https://github.com/s-matyukevich/raspberry-pi-os/blob/master/docs/lesson03/rpi-os.md
 
 ## [timer_init](https://github.com/maxilli13/raspvisor_M1/blob/master/src/timer.c#L9-L11)
