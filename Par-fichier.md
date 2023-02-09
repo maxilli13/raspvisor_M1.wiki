@@ -36,3 +36,9 @@ Puis, on définit une liste qui contiendra nos tâches ainsi qu'un entier qui co
 Ce fichier contient une seule fonction : cpu\_switch\_to.
 
 * [cpu\_switch\_to](https://github.com/maxilli13/raspvisor_M1/wiki/sched.S#cpu\_switch\_to)
+
+# [irq.c](https://github.com/maxilli13/raspvisor_M1/wiki/irq.c)
+
+# [irq.S](https://github.com/maxilli13/raspvisor_M1/wiki/irq.S)
+
+# [entry.S](https://github.com/maxilli13/raspvisor_M1/wiki/entry.S)
