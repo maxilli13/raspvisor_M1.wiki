@@ -17,7 +17,7 @@ Le raspberry pi 3 possède deux ports séries.
 * [is\_uart\_forwarded\_task](https://github.com/maxilli13/raspvisor_M1/wiki/mini_uart.c#is\_uart\_forwarded\_task)
 * [handle\_uart\_irq](https://github.com/maxilli13/raspvisor_M1/wiki/mini_uart.c#handle\_uart\_irq)
 
-# [sched.c](https://github.com/maxilli13/raspvisor_M1/wiki/sched.c)
+# [sched.c](https://github.com/maxilli13/raspvisor_M1/wiki/sched.c-sched.S#schedc)
 On récupère la tâche initiale définit dans sched.h.
 Puis, on définit une liste qui contiendra nos tâches ainsi qu'un entier qui contient le nombre de tâches courantes.
 
@@ -32,13 +32,13 @@ Puis, on définit une liste qui contiendra nos tâches ainsi qu'un entier qui co
 * [vm\_leaving\_work](https://github.com/maxilli13/raspvisor_M1/wiki/sched.c#vm\_leaving\_work)
 * [show\_task\_list](https://github.com/maxilli13/raspvisor_M1/wiki/sched.c#show\_task\_list)
 
-# [sched.S](https://github.com/maxilli13/raspvisor_M1/wiki/sched.S)
+# [sched.S](https://github.com/maxilli13/raspvisor_M1/wiki/sched.c-sched.S#scheds)
 Ce fichier contient une seule fonction : cpu\_switch\_to.
 
 * [cpu\_switch\_to](https://github.com/maxilli13/raspvisor_M1/wiki/sched.S#cpu\_switch\_to)
 
-# [irq.c](https://github.com/maxilli13/raspvisor_M1/wiki/irq.c-irq.S)
+# [irq.c](https://github.com/maxilli13/raspvisor_M1/wiki/irq.c-irq.S#irqc)
 
-# [irq.S](https://github.com/maxilli13/raspvisor_M1/wiki/irq.c-irq.S)
+# [irq.S](https://github.com/maxilli13/raspvisor_M1/wiki/irq.c-irq.S#irqS)
 
 # [entry.S](https://github.com/maxilli13/raspvisor_M1/wiki/entry.S)
