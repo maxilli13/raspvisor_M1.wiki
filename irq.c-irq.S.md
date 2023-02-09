@@ -33,3 +33,21 @@ de quelle interruption il s’agit afin d'appeler la bonne fonction de gestion d
 est détectée, elle affiche un message d’erreur.
 irq &= ~SYSTEM_TIMER_IRQ_1_BIT; permet de mettre a zero de bit de l’interruption.
 Ce qui permet de savoir que l’interruption a été traitée.
+Ce sont des registres de ARM
+ENABLE_IRQS_1 : une constante définie qui contient l'adresse de registre de contrôle
+des interruptions permettant d’activer les interruptions.Ce registre permet juste
+l’activation des interruptions ne veut pas dire qu’elles s'exécutent obligatoirement elle
+intervient, à moins que la source soit configurée aussi
+L'instruction put32 écrase les valeurs car son implémentation en assembleur utilise
+l’instruction str w1,[x0] signifie "store word", la valeur dans w1 sera écrite à l'adresse
+mémoire pointée par x0.
+IRQ_PENDING_1 est un registre qui indique que les interruptions sont en attente de
+traitement. Chaque bit du registre représente une interruption distincte. Si le bit
+correspondant à une interruption est activé, cela signifie que cette interruption est en
+attente d'être traitée.
+Liens pour les registres
+https://www.semanticscholar.org/paper/Porting-the-Embedded-Xinu-Operating-System-t
+o-the-Biggers/fc2d9f3bb1eb705a65ed0ceeaf3fc7af1dd14c50
+Commande assembleur
+http://vision.gel.ulaval.ca/~jflalonde/cours/1001/h15/notes/10.%20ARM%20--%20variabl
+es%20et%20acces%20memoire.pdf
