@@ -1,1 +1,1 @@
-Ceci est le Wiki qui présente l'analyse des différents fichiers que compose l'hyperviseur raspvisor.
+Ceci est le wiki qui présente l'analyse des différents fichiers que compose l'hyperviseur raspvisor.
